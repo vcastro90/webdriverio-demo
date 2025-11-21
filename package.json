@@ -1,0 +1,30 @@
+{
+  "name": "webdriverio-demo",
+  "version": "1.0.0",
+  "description": "WebdriverIO demo project with improved login tests",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "wdio run wdio.conf.js",
+    "test:headed": "cross-env HEADED=true wdio run wdio.conf.js",
+    "test:headless": "wdio run wdio.conf.js",
+    "test:debug": "cross-env HEADED=true wdio run wdio.conf.js --logLevel debug",
+    "test:login": "cross-env HEADED=true wdio run wdio.conf.js --spec test/specs/test.e2e.js"
+  },
+  "keywords": [
+    "webdriverio",
+    "automation",
+    "testing"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@wdio/cli": "^8.x.x",
+    "@wdio/local-runner": "^9.20.1",
+    "@wdio/mocha-framework": "^8.x.x",
+    "@wdio/spec-reporter": "^8.x.x",
+    "chromedriver": "^142.0.3",
+    "cross-env": "^10.1.0",
+    "webdriverio": "^8.x.x"
+  }
+}
